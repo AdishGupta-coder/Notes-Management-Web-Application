@@ -1,0 +1,37 @@
+{% extends "layout.html" %}
+
+{% block title %}Notes{% endblock %}
+
+{% block header %}
+    <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+{% endblock %}
+
+{% block main %} 
+    <div class="input-group">
+        <select class="form-select" id="inputGroupSelect04" aria-label="Example select with button addon">
+        <option selected disabled>Choose the privacy setting of document...</option>
+        <option value="public">Public</option>
+        <option value="private">Private</option>
+        </select>
+    </div>
+
+    <div class="editor-container">
+        <h1>Text Editor</h1>
+        <textarea id="editor" placeholder="Start Typing...">{{content}}</textarea>
+        <div>
+            File Name:
+            <input id="method" type="hidden" value="{{method}}" style="position: absolute">
+            <input id="filename" type="text" placeholder="Enter name">
+            <button id="save" onclick="saveFile()">Save</button>
+        </div>
+        <p id="status"></p>
+    </div>
+
+    <script>
+        window.name = "{{name}}"
+        window.privacy = "{{privacy}}"
+        window.perms = "{{perms}}"
+        window.id = "{{id}}"
+    </script>
+    <script src="/static/notes.js"></script>
+{% endblock %}

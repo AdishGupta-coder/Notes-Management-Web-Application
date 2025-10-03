@@ -1,0 +1,38 @@
+{% extends "layout.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block header %}
+    <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+{% endblock %}
+
+{% block main %}
+    <div id="discover">
+    <div id="discover-get">
+        <form action="/discover" method="GET">
+            <div class="form-group" id="discover-form">
+                <input name="username" autocomplete="off" placeholder="Enter Username" id="usersearch">
+                <button type="submit" >Search</button>
+            </div>
+        </form>
+        <ul id="userul"></ul>
+    </div>
+    <div id="discover-post">
+        <div>Notes:</div>
+        <p></p>
+        <p></p>
+        <ol style="list-style: none">
+            {% for row in rows %}
+            <li>
+                <form action="/notes" method="POST">
+                    <input type="hidden" name="id" value="{{ row['id'] }}">
+                    <button type="submit" class="nav-link" id="txt"> {{ row["name"] }} </button>
+                </form>
+            </li>
+            <p></p>
+            {% endfor %}
+        </ol>
+    </div>
+    </div>
+    <script src="/static/discover.js"></script>
+{% endblock %}

@@ -1,0 +1,44 @@
+{% extends "layout.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block header %}
+    <li class="nav-item"><a class="nav-link" href="/notes">Create Notes</a></li>
+    <li class="nav-item"><a class="nav-link" href="/discover">Discover</a></li>
+    <li class="nav-item"><a class="nav-link" href="/password">Change Password</a></li>
+{% endblock %}
+
+{% block main %}
+    <div>
+        Notes:
+        <p></p><p></p>
+        <table style="width: 100%">
+            <tr>
+                <th>Document</th>
+                <th>Privacy</th>
+                <th>Delete</th>
+            </tr>
+            {% for row in rows %}
+            <tr>
+                <td>
+                <form action="/notes" method="POST">
+                    <input type="hidden" name="id" value="{{ row['id'] }}">
+                    <button type="submit" id="txt"> {{ row["name"] }} </button>
+                </form>
+                </td>
+                <td>
+                {{row["privacy"]}}
+                </td>
+                <td>
+                <form action="/delete" method="POST">
+                    <input type="hidden" name="id" value="{{ row['id'] }}">
+                    <button type="submit" id="delete">
+                        <img src="/static/delete-icon.webp" alt="Delete" id="img-delete">
+                    </button>
+                </form>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+{% endblock %}

@@ -1,0 +1,161 @@
+/* Size for brand */
+nav .navbar-brand
+{
+    font-size: xx-large;
+}
+
+/* Colors for brand */
+nav .navbar-brand .blue
+{
+    color: #537fbe;
+}
+nav .navbar-brand .red
+{
+    color: #ea433b;
+}
+nav .navbar-brand .yellow
+{
+    color: #f5b82e;
+}
+nav .navbar-brand .green
+{
+    color: #2e944b;
+}
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f5f5f5;
+}
+
+.editor-container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+textarea {
+    width: 100%;
+    height: 300px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+input {
+    width: calc(100% - 10px);
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+#status {
+    margin-top: 10px;
+    color: green;
+    font-size: 14px;
+    text-align: center;
+}
+
+
+#password {
+    visibility: hidden;
+    display: block;
+}
+
+#delete {
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    background: none;
+    border: none;
+    margin: left 90vw;;
+}
+
+
+#txt {
+    background: none;
+    border: none;
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+    padding: 0;
+}
+
+#txt:hover {
+    color: darkblue;
+    text-decoration: none;
+}
+
+#txt:focus {
+    outline: none;
+}
+
+#img-delete {
+    width: 3.5vh;
+}
+
+#index-list {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    position: relative;
+}
+
+#discover-form {
+    margin-left: auto;
+    display: inline-flex;
+    justify-content: space-between;
+}
+
+#discover-get {
+    display: grid;
+}
+
+#discover-post {
+    margin-right: auto;
+    position: relative;
+    justify-items: center;
+}
+
+#discover {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    width: 100%;
+    position: relative;
+}
+
+#indexPrivacy {
+    position: absolute;
+    justify-self: center;
+}
